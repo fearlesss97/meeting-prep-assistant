@@ -94,3 +94,19 @@ is what lets you ask short follow-ups.
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+
+## 🎥 Live Project Demo
+
+Watch the Meeting Prep Assistant in action:
+
+[▶️ Watch the Demo on YouTube](https://www.youtube.com/watch?v=S_kNx1WeOc4)
+
+This demonstration showcases the Meeting Prep Assistant project developed for the Amazon Developer Hackathon — Alexa+ Track, powered by AWS Bedrock.
+
+## 🔗 Project Links
+
+- **GitHub Repository:** https://github.com/fearlesss97/meeting-prep-assistant
+- **Video Demonstration:** https://www.youtube.com/watch?v=S_kNx1WeOc4
+
+
